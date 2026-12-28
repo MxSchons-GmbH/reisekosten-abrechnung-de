@@ -1,0 +1,38 @@
+@page {
+  size: A4;
+  margin: 19mm 19mm 16mm;
+  @bottom-left {
+    content: "Seite " counter(page) "/" counter(pages) " - %TITLE%";
+    font: 8pt "Helvetica Neue", Arial, sans-serif;
+    color: #333;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 8.5pt/1.45 "Helvetica Neue", Arial, sans-serif; color: #222; }
+h1 { font-size: 14pt; font-weight: 400; letter-spacing: .02em; margin: 0 0 9mm; }
+h2 { font-size: 8.5pt; font-weight: 700; margin: 0 0 2mm; }
+section { border-bottom: .3mm solid #d5d5d5; padding: 0 0 3mm; margin: 0 0 4mm; break-inside: avoid; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; vertical-align: top; padding: 1mm 0; font-weight: 400; }
+th { width: 35mm; padding-right: 3mm; }
+td { color: #666; overflow-wrap: anywhere; }
+td.num { width: 38mm; text-align: right; color: #222; white-space: nowrap; }
+.head td.num { width: 0; }
+.soft { color: #777; }
+.closing { break-inside: avoid; }
+.totals td { color: #222; text-align: right; }
+.totals td:last-child { width: 32mm; }
+.totals .total td { font-weight: 700; }
+.sign { width: 85mm; margin-top: 15mm; padding-top: 2mm; border-top: .3mm solid #bbb; }
+.signed { width: 85mm; height: 16mm; margin-top: -6mm; display: flex; justify-content: space-between; align-items: flex-end; }
+.signed img { max-height: 16mm; max-width: 60mm; }
+.sign.after { margin-top: 1mm; }
+.meals th { width: 1%; min-width: 35mm; white-space: nowrap; }
+.basis { margin: 4mm 0 0; font-size: 7pt; color: #777; }
+.cover { border: 0; }
+.cover th { width: 50mm; font-weight: 700; }
+.cover table { font-size: 10pt; }
+.attachment { break-after: page; }
+.attachment:last-child { break-after: auto; }
+.attachment h3 { font-size: 11pt; margin: 0 0 1mm; max-height: 2.9em; overflow: hidden; }
+.attachment p { margin: 0; }

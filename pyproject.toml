@@ -1,0 +1,19 @@
+[project]
+name = "reisekosten"
+version = "0.1.0"
+description = "German travel expense reports (Verpflegungsmehraufwand) from a small trip file"
+requires-python = ">=3.12"
+dependencies = ["pyyaml>=6", "pypdf>=5", "pillow>=11"]
+
+[project.scripts]
+reisekosten = "reisekosten.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

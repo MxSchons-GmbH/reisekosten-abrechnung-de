@@ -1,0 +1,18 @@
+# A made-up trip. Copy it to start your own.
+title: Kundentermine Paris und Wien
+traveler: Erika Mustermann
+project: Musterprojekt
+purpose: "Workshop bei einem Kunden in Paris, danach Fachkonferenz in Wien."
+
+stops:   # first = start, last = end, local times
+  - {place: München, country: Deutschland, at: 2026-03-09 07:30}
+  - {place: Paris, country: Frankreich, city: Paris, at: 2026-03-09 11:45}
+  - {place: Wien, country: Österreich, at: 2026-03-11 18:20}
+  - {place: München, country: Deutschland, at: 2026-03-13 20:10}
+
+meals:   # only meals someone else provided
+  2026-03-10: [lunch]
+  2026-03-12: [breakfast]
+
+costs:   # only what the traveller paid privately
+  - {kind: transport, title: Taxi, label: Flughafen zum Hotel, date: 2026-03-09, amount: 24.50}

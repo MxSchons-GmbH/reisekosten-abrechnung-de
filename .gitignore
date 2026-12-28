@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+# This repo holds the tool, never anyone's trips. Keep those in a folder of your own.
+/trips/
+/reisekosten-data/
+out/
+receipts/
+signature.*
+*.pdf
