@@ -127,3 +127,7 @@ uv run reisekosten import-rates 2027 ~/Downloads/bmf-2027.pdf
 The import stops at names or amounts that look misread, and lists every change from the year before. Compare that list with the bold print in the PDF, since a missing or wrong row can still slip through. Then run `uv run pytest`, and commit `rates/2027.csv`.
 
 The rules and their limits are in [docs/rules.md](docs/rules.md).
+
+## Licence
+
+[MIT](LICENSE)
